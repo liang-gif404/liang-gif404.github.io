@@ -1,0 +1,16 @@
+/* V18.1: cleaner compact cards and stronger blue accents. Original articles and translations remain unchanged. */
+:root{--accent:#315f85}
+
+a{color:var(--accent)}
+a:hover{color:#234969}
+.masthead .nav a:hover,.masthead .nav a[aria-current="location"]{color:#234969;border-bottom-color:#315f85}
+header .lang button[data-switch-lang]{background:#e4edf5;color:#244f76;border:1px solid #c5d6e6}
+header .lang button[data-switch-lang]:hover{background:#d8e6f1;color:#1f476b}
+.topic-tag{background:#dce9f4;color:#244f76;border:1px solid #c4d6e6;font-weight:600}
+.work .links a,.detail>.links a,.project-links a{color:#315f85}
+.detail>.links a,.project-links a{border-color:#b9ccdd}
+.detail>.links a:hover,.project-links a:hover{background:#eaf1f7}
+
+/* Compact two-column thumbnail cards: keep image, date, title, tags and links; omit summaries. */
+#sec-4 .finance-compact .desc,
+#sec-8 .more-apd .desc{display:none!important}
