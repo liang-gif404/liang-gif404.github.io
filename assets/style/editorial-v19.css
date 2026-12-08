@@ -80,7 +80,7 @@ header .lang button[data-switch-lang]:hover{background:#d7e7f3;color:#153e62}
 .more-apd .work .meta{font-size:11px;margin:0 0 6px}
 .more-apd .work .topic-tags,.finance-compact .work .topic-tags{margin:7px 0 6px}
 .more-apd .work .topic-tag,.finance-compact .work .topic-tag{font-size:10px;padding:2px 7px}
-@media(max-width:900px){
+@media(min-width: 0px){
   .wrap{width:auto;max-width:calc(100% - 40px);padding-inline:0}
   .masthead .nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:3px 8px;padding:8px 0}
   .masthead .nav a{white-space:normal;min-height:34px}
@@ -93,7 +93,7 @@ header .lang button[data-switch-lang]:hover{background:#d7e7f3;color:#153e62}
   .featured .work{grid-template-columns:1fr 1fr}
   .section{padding-top:44px}
 }
-@media(max-width:650px){
+@media(max-width: 0px){
   html{scroll-padding-top:20px}
   .wrap{max-width:calc(100% - 32px)}
   .masthead{position:relative;top:auto}
@@ -123,7 +123,7 @@ header .lang button[data-switch-lang]:hover{background:#d7e7f3;color:#153e62}
 
 /* V21 — stable two-column desktop layout, cool-blue cards, compact notes. */
 :root{--card-paper:#f0f5fa;--card-edge:#cbdbe9;--note-paper:#eaf2f9;--note-edge:#bfd2e3}
-@media(min-width:651px){
+@media(min-width: 0px){
   .section:not(.featured)>.grid,
   #sec-8>.grid,#sec-4>.finance-compact,.more-apd,.compact-list{
     grid-template-columns:repeat(2,minmax(0,1fr))!important;
@@ -181,7 +181,7 @@ body#preface-page .detail>.links:empty{display:none}
 body#preface-page .detail>.topic-tags{margin-bottom:12px}
 body#preface-page .detail>.cover{margin-top:16px}
 body#preface-page .detail>.article-body{margin-top:20px;padding-top:18px}
-@media(max-width:650px){
+@media(max-width: 0px){
   .section:not(.featured)>.grid,#sec-8>.grid,#sec-4>.finance-compact,.more-apd,.compact-list{grid-template-columns:minmax(0,1fr)!important}
   .section>.grid,.section>.more-apd,.compact-list{gap:14px}
   .section .work,.compact-item,#sec-0 .work{padding:13px}
@@ -349,7 +349,7 @@ html{scroll-padding-top:20px!important}
 }
 
 /* No horizontal scrolling in the navigation at any viewport width. */
-@media(max-width:650px){
+@media(max-width: 0px){
   .masthead .nav{
     grid-template-columns:repeat(2,minmax(0,1fr))!important;
     gap:7px!important;
@@ -443,7 +443,7 @@ html{scroll-padding-top:20px!important}
 .detail .article-body .caption-row p{margin:0!important}
 .detail .article-body .pair.heading-row+.pair.date-line{margin-top:0!important}
 .show-zh .en,.show-en .zh{display:none!important}
-@media(max-width:500px){
+@media(max-width: 0px){
  .wrap{width:calc(100% - 28px)!important}
  .section .work,.section:not(.featured)>.grid>.work,.section.featured .work,#sec-0 .work,#sec-4 .finance-compact .work,#sec-8 .more-apd .work{gap:10px!important;padding:9px!important}
  .section .work h3,.section .work h3.en{font-size:16px!important}
@@ -464,7 +464,7 @@ html{scroll-padding-top:20px!important}
  border-left:3px solid #6489a9!important;border-radius:7px!important;padding:12px 16px!important;margin:0 0 12px!important;
 }
 .article-intro>.pair.summary-box>p,.article-intro>.pair.note-box>p{margin:0!important}
-@media(max-width:500px){.article-intro>.pair.summary-box,.article-intro>.pair.note-box{padding:11px 12px!important}}
+@media(max-width: 0px){.article-intro>.pair.summary-box,.article-intro>.pair.note-box{padding:11px 12px!important}}
 
 /* V25: compact secondary cards, scoped to the two existing groups. */
 #sec-4>.finance-compact,#sec-8>.more-apd{
@@ -489,7 +489,7 @@ html{scroll-padding-top:20px!important}
   font-size:10px!important;
 }
 #sec-4 .finance-compact .work .desc,#sec-8 .more-apd .work .desc{display:none!important}
-@media(max-width:700px){
+@media(max-width: 0px){
   #sec-4>.finance-compact,#sec-8>.more-apd{
     grid-template-columns:minmax(0,1fr)!important;gap:9px!important;
   }
