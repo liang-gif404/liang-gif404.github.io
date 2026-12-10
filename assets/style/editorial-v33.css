@@ -803,3 +803,116 @@ body.show-en .detail .zh{display:none!important}
   .detail .article-cover{margin:20px 0 28px!important}
   .detail .article-cover img{border-radius:6px!important}
 }
+
+/* V36: compact bilingual abstract before the article body. */
+.detail .article-abstract{
+  box-sizing:border-box!important;
+  display:block!important;
+  margin:24px 0 30px!important;
+  padding:16px 20px 17px!important;
+  border-left:3px solid #7398b5!important;
+  border-top:1px solid #dce7ef!important;
+  border-bottom:1px solid #dce7ef!important;
+  background:#f4f7fa!important;
+  border-radius:0 5px 5px 0!important;
+}
+.detail .article-abstract .abstract-label{
+  display:flex!important;
+  gap:8px!important;
+  align-items:center!important;
+  margin:0 0 8px!important;
+  color:#607b91!important;
+  font:600 12px/1.5 var(--sans)!important;
+  letter-spacing:.12em!important;
+}
+.detail .article-abstract p.zh,
+.detail .article-abstract p.en{
+  margin:0!important;
+  color:#294b68!important;
+  font:600 19px/1.6 var(--zh-serif, "Songti SC",serif)!important;
+}
+.detail .article-abstract p.en{
+  margin-top:2px!important;
+  color:#526a7d!important;
+  font:500 16px/1.65 var(--en-serif,Georgia,serif)!important;
+}
+@media(max-width:700px){
+  .detail .article-abstract{margin:20px 0 26px!important;padding:14px 15px!important}
+  .detail .article-abstract p.zh{font-size:18px!important}
+  .detail .article-abstract p.en{font-size:15px!important}
+}
+
+/* V37: normalize article-column side spacing and explicitly center intended subheads.
+   Shared by all article pages; ordinary editorial subheads remain left-aligned. */
+.detail {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  box-sizing: border-box !important;
+}
+.detail .article-body {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  box-sizing: border-box !important;
+}
+.detail .article-body > .pair:not(.caption-row) {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  box-sizing: border-box !important;
+}
+.detail .article-body > .pair:not(.caption-row) > p,
+.detail .article-body > .pair:not(.caption-row) > span {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  box-sizing: border-box !important;
+}
+.detail .article-body > .pair.caption-row {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 4px !important;
+  padding-right: 4px !important;
+  box-sizing: border-box !important;
+}
+/* The preface uses centered Chinese chapter numerals; center both language variants
+   across the full reading column, not in separate language-column positions. */
+body#preface-page .detail .article-body > .pair.heading-row,
+.detail .article-body > .pair.heading-row.center-heading,
+.detail .article-body > .pair.heading-row.tagged-heading {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+}
+body#preface-page .detail .article-body > .pair.heading-row > h3,
+.detail .article-body > .pair.heading-row.center-heading > h3,
+.detail .article-body > .pair.heading-row.tagged-heading > h3,
+.detail .article-body > .pair.heading-row > h3.center {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+}
