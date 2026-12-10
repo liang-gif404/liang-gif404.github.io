@@ -12,8 +12,8 @@
   }
   function fit(){
     const width=root.clientWidth;
-    scale=Math.min(1,Math.max(.1,(width-24)/820));
-    wrap.style.zoom=String(scale);
+    scale=1;
+    wrap.style.removeProperty('zoom');
     offset();
   }
   fit();
@@ -39,10 +39,17 @@
   if(home){
     const nav=[...document.querySelectorAll('.masthead .nav a[href^="#"]')];
     function heading(a){return document.querySelector(a.getAttribute('href'))?.querySelector('.section-title');}
+    let lastActive=null;
     function active(){
       let item=null;const top=(mast?mast.getBoundingClientRect().bottom:0)+22;
       for(const a of nav){const s=heading(a);if(s&&s.getBoundingClientRect().top<=top)item=a;}
       for(const a of nav){if(a===item)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');}
+      if(!item && lastActive && nav[0]) nav[0].parentElement.scrollLeft=0;
+      if(item && item!==lastActive && item.parentElement.scrollWidth>item.parentElement.clientWidth){
+        const n=item.parentElement, r=item.getBoundingClientRect(), nr=n.getBoundingClientRect();
+        if(r.left<nr.left||r.right>nr.right)n.scrollLeft+=r.left-nr.left-(nr.width-r.width)/2;
+      }
+      lastActive=item;
     }
     window.addEventListener('scroll',active,{passive:true});active();
     // Give the final category enough scrolling room to align its heading too.
