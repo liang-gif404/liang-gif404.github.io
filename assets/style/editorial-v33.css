@@ -916,3 +916,73 @@ body#preface-page .detail .article-body > .pair.heading-row > h3,
   text-align: center !important;
   box-sizing: border-box !important;
 }
+
+/* V38: final article-wide alignment and readable closing signatures.
+   Apply to the shared article stylesheet only; no article HTML is changed. */
+
+/* Preface chapter numerals and explicitly centered editorial headings are centered.
+   Tagged interview/section labels retain their original left-aligned treatment. */
+body#preface-page .detail .article-body > .pair.heading-row,
+.detail .article-body > .pair.heading-row.center-heading{
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  margin-left:0!important;
+  margin-right:0!important;
+  padding-left:0!important;
+  padding-right:0!important;
+  text-align:center!important;
+  box-sizing:border-box!important;
+}
+body#preface-page .detail .article-body > .pair.heading-row > h3,
+.detail .article-body > .pair.heading-row.center-heading > h3{
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+  text-align:center!important;
+  box-sizing:border-box!important;
+}
+.detail .article-body > .pair.heading-row.tagged-heading,
+.detail .article-body > .pair.heading-row.tagged-heading > h3{
+  text-align:left!important;
+}
+
+/* The preface's closing date and place should read as a deliberate sign-off,
+   not as tiny footnotes. Keep both lines right-aligned and evenly spaced. */
+.detail .article-body > .pair.signature-line{
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  margin:0 0 10px!important;
+  padding:0!important;
+  text-align:right!important;
+  color:#52687b!important;
+  font-size:18px!important;
+  line-height:1.7!important;
+  letter-spacing:.01em!important;
+  box-sizing:border-box!important;
+}
+.detail .article-body > .pair.signature-line > p,
+.detail .article-body > .pair.signature-line > span{
+  width:100%!important;
+  max-width:100%!important;
+  margin:0!important;
+  padding:0!important;
+  text-align:right!important;
+  font-size:inherit!important;
+  line-height:inherit!important;
+  color:inherit!important;
+}
+.detail .article-body > .pair.signature-line:last-child{
+  margin-bottom:0!important;
+}
+
+@media(max-width:700px){
+  .detail .article-body > .pair.signature-line{
+    margin-bottom:8px!important;
+    font-size:17px!important;
+    line-height:1.7!important;
+  }
+}
